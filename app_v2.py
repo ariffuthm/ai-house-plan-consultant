@@ -5,8 +5,8 @@ import json
 import os
 
 # --- 1. CONFIGURATION & AI INITIALIZATION ---
-# ⚠️ MAKE SURE YOUR KEY IS ACTIVE IN YOUR GOOGLE AI STUDIO CONSOLE
-GEMINI_API_KEY = "AQ.Ab8RN6IPmktuYfKueyL9x3w45S6mnSRcUPvFQX3k-_9kzLhbtQ"
+# Fetch the key securely from Streamlit's environment secrets
+GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 
 st.set_page_config(page_title="AI House Plan Consultant", page_icon="🏠", layout="wide")
 st.title("🤖 AI House Plan Consultant")
